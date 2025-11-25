@@ -1,0 +1,1866 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Academia Automatizaciones | YouTube, Dropshipping e IA</title>
+  <meta name="description" content="Cursos para automatizar canales de YouTube, empezar con el dropshipping e implementar la IA en tu día a día para ganar dinero." />
+  <style>
+    /* --------------------
+       ESTILOS GENERALES
+    --------------------- */
+    :root {
+      --bg-color: #050816;
+      --bg-soft: #0b1020;
+      --accent: #4f46e5;
+      --accent-soft: rgba(79, 70, 229, 0.1);
+      --accent-strong: #6366f1;
+      --text-main: #f9fafb;
+      --text-muted: #9ca3af;
+      --card-bg: #111827;
+      --border-soft: #1f2933;
+      --danger: #ef4444;
+      --success: #22c55e;
+      --radius-xl: 18px;
+      --shadow-soft: 0 18px 40px rgba(0, 0, 0, 0.45);
+      --max-width: 1120px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: radial-gradient(circle at top, #1f2937 0, #050816 40%) fixed;
+      color: var(--text-main);
+      line-height: 1.6;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    section {
+      padding: 4rem 0;
+    }
+
+    @media (min-width: 1024px) {
+      section {
+        padding: 5.5rem 0;
+      }
+    }
+
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.2rem 0.75rem;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.9);
+      border: 1px solid rgba(148, 163, 184, 0.3);
+      color: var(--text-muted);
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .tag-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background: var(--accent);
+      box-shadow: 0 0 8px rgba(99, 102, 241, 0.8);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      padding: 0.8rem 1.4rem;
+      border-radius: 999px;
+      border: none;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: transform 0.12s ease, box-shadow 0.12s ease, background 0.12s ease,
+        color 0.12s ease, border-color 0.12s ease;
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background: linear-gradient(to right, var(--accent), var(--accent-strong));
+      color: #f9fafb;
+      box-shadow: 0 14px 30px rgba(79, 70, 229, 0.4);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 18px 40px rgba(79, 70, 229, 0.6);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--text-main);
+      border: 1px solid rgba(148, 163, 184, 0.5);
+    }
+
+    .btn-outline:hover {
+      background: rgba(15, 23, 42, 0.9);
+      transform: translateY(-1px);
+    }
+
+    .pill {
+      font-size: 0.78rem;
+      padding: 0.2rem 0.7rem;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.9);
+      border: 1px solid rgba(148, 163, 184, 0.3);
+      color: var(--text-muted);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      white-space: nowrap;
+    }
+
+    .badge-green {
+      color: var(--success);
+      font-size: 0.7rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    /* --------------------
+       NAVBAR
+    --------------------- */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(16px);
+      background: linear-gradient(
+        to bottom,
+        rgba(3, 7, 18, 0.9),
+        rgba(3, 7, 18, 0.6),
+        transparent
+      );
+      border-bottom: 1px solid rgba(15, 23, 42, 0.8);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.9rem 1.5rem;
+      max-width: var(--max-width);
+      margin: 0 auto;
+    }
+
+    .nav-left {
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+    }
+
+    .logo-mark {
+      width: 34px;
+      height: 34px;
+      border-radius: 30%;
+      background: radial-gradient(circle at 30% 20%, #fbbf24, #fb7185, #6366f1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      color: #020617;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+      font-size: 0.9rem;
+    }
+
+    .logo-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.2;
+    }
+
+    .logo-title {
+      font-weight: 700;
+      font-size: 0.98rem;
+    }
+
+    .logo-subtitle {
+      font-size: 0.7rem;
+      color: var(--text-muted);
+    }
+
+    .nav-links {
+      display: none;
+      gap: 1.5rem;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    .nav-links a {
+      position: relative;
+      padding-bottom: 0.2rem;
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      height: 1px;
+      width: 0;
+      background: linear-gradient(to right, var(--accent), var(--accent-strong));
+      transition: width 0.15s ease;
+    }
+
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+
+    .nav-cta {
+      display: none;
+      align-items: center;
+      gap: 0.8rem;
+    }
+
+    .nav-toggle {
+      display: inline-flex;
+      border: 1px solid rgba(148, 163, 184, 0.4);
+      border-radius: 999px;
+      padding: 0.35rem 0.7rem;
+      background: rgba(15, 23, 42, 0.9);
+      cursor: pointer;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .nav-toggle span {
+      display: block;
+      width: 14px;
+      height: 1.5px;
+      background: rgba(148, 163, 184, 0.9);
+      position: relative;
+    }
+
+    .nav-toggle span::before,
+    .nav-toggle span::after {
+      content: "";
+      position: absolute;
+      width: 14px;
+      height: 1.5px;
+      background: rgba(148, 163, 184, 0.9);
+      left: 0;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+
+    .nav-toggle span::before {
+      top: -4px;
+    }
+
+    .nav-toggle span::after {
+      top: 4px;
+    }
+
+    .nav-toggle.active span {
+      background: transparent;
+    }
+
+    .nav-toggle.active span::before {
+      transform: translateY(4px) rotate(45deg);
+    }
+
+    .nav-toggle.active span::after {
+      transform: translateY(-4px) rotate(-45deg);
+    }
+
+    .nav-mobile {
+      display: none;
+      padding: 0 1.5rem 0.8rem;
+    }
+
+    .nav-mobile.open {
+      display: block;
+    }
+
+    .nav-mobile-links {
+      display: flex;
+      flex-direction: column;
+      gap: 0.8rem;
+      margin-bottom: 1rem;
+      color: var(--text-muted);
+    }
+
+    .nav-mobile-links a {
+      padding: 0.35rem 0;
+    }
+
+    .nav-mobile-cta {
+      display: flex;
+      gap: 0.6rem;
+      flex-wrap: wrap;
+    }
+
+    @media (min-width: 900px) {
+      .nav-links {
+        display: flex;
+      }
+      .nav-cta {
+        display: flex;
+      }
+      .nav-toggle {
+        display: none;
+      }
+      .nav-mobile {
+        display: none !important;
+      }
+      header {
+        border-bottom: 1px solid rgba(15, 23, 42, 0.9);
+      }
+    }
+
+    /* --------------------
+       HERO
+    --------------------- */
+    .hero {
+      padding-top: 3rem;
+    }
+
+    @media (min-width: 900px) {
+      .hero {
+        padding-top: 4.5rem;
+      }
+    }
+
+    .hero-grid {
+      display: grid;
+      gap: 3rem;
+    }
+
+    @media (min-width: 960px) {
+      .hero-grid {
+        grid-template-columns: minmax(0, 3fr) minmax(0, 2.4fr);
+        align-items: center;
+        gap: 3.5rem;
+      }
+    }
+
+    .hero-title {
+      font-size: clamp(2.1rem, 4vw, 3rem);
+      font-weight: 750;
+      letter-spacing: -0.03em;
+      margin-top: 1rem;
+      margin-bottom: 0.9rem;
+    }
+
+    .hero-title span {
+      background: linear-gradient(to right, #f97316, #facc15, #22c55e, #38bdf8);
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+
+    .hero-subtitle {
+      color: var(--text-muted);
+      font-size: 0.98rem;
+      max-width: 32rem;
+      margin-bottom: 1.4rem;
+    }
+
+    .hero-bullets {
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+      margin-bottom: 1.6rem;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    .hero-bullets-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.5rem;
+    }
+
+    .hero-bullets-item-icon {
+      width: 18px;
+      height: 18px;
+      border-radius: 999px;
+      background: rgba(34, 197, 94, 0.12);
+      border: 1px solid rgba(34, 197, 94, 0.6);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.75rem;
+      color: var(--success);
+      margin-top: 0.1rem;
+    }
+
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+      align-items: center;
+      margin-bottom: 1.5rem;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    .hero-meta-block {
+      display: inline-flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      align-items: center;
+    }
+
+    .divider-dot {
+      width: 4px;
+      height: 4px;
+      border-radius: 999px;
+      background: rgba(148, 163, 184, 0.8);
+    }
+
+    .hero-right {
+      position: relative;
+    }
+
+    .hero-card {
+      background: radial-gradient(circle at top left, #1d283a 0, #020617 50%);
+      border-radius: 26px;
+      padding: 1.4rem 1.4rem 1.5rem;
+      border: 1px solid rgba(148, 163, 184, 0.25);
+      box-shadow: var(--shadow-soft);
+      position: relative;
+      overflow: hidden;
+    }
+
+    @media (min-width: 960px) {
+      .hero-card {
+        padding: 1.6rem 1.6rem 1.7rem;
+      }
+    }
+
+    .hero-card-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 1.2rem;
+    }
+
+    .hero-card-title {
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+
+    .hero-card-chip {
+      font-size: 0.72rem;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+      border: 1px solid rgba(148, 163, 184, 0.4);
+      color: var(--text-muted);
+    }
+
+    .hero-card-main {
+      display: grid;
+      gap: 1.1rem;
+    }
+
+    .hero-card-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0.7rem;
+    }
+
+    .hero-mini-card {
+      padding: 0.65rem;
+      border-radius: 14px;
+      background: rgba(15, 23, 42, 0.9);
+      border: 1px solid rgba(55, 65, 81, 0.9);
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+    }
+
+    .hero-mini-label {
+      font-size: 0.7rem;
+      color: var(--text-muted);
+    }
+
+    .hero-mini-value {
+      font-size: 0.96rem;
+      font-weight: 600;
+    }
+
+    .hero-mini-pill {
+      font-size: 0.7rem;
+      color: var(--success);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+    }
+
+    .hero-mini-pill span {
+      font-size: 0.7rem;
+    }
+
+    .hero-timeline {
+      display: grid;
+      gap: 0.6rem;
+      font-size: 0.8rem;
+    }
+
+    .hero-timeline-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.5rem 0.55rem;
+      border-radius: 12px;
+      background: rgba(15, 23, 42, 0.85);
+      border: 1px solid rgba(31, 41, 55, 0.9);
+    }
+
+    .hero-timeline-item span:first-child {
+      color: var(--text-muted);
+    }
+
+    .hero-timeline-item span:last-child {
+      font-weight: 500;
+      font-size: 0.82rem;
+    }
+
+    .hero-card-footer {
+      margin-top: 0.9rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.75rem;
+      color: var(--text-muted);
+    }
+
+    .hero-badge-live {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      padding: 0.25rem 0.55rem;
+      border-radius: 999px;
+      background: rgba(22, 101, 52, 0.18);
+      border: 1px solid rgba(34, 197, 94, 0.6);
+      color: var(--success);
+    }
+
+    .hero-badge-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 999px;
+      background: var(--success);
+      box-shadow: 0 0 10px rgba(34, 197, 94, 0.9);
+    }
+
+    .hero-card-orbit {
+      position: absolute;
+      inset: -40%;
+      opacity: 0.18;
+      background-image: radial-gradient(circle at center, transparent 0, transparent 55%, #4f46e5 56%, transparent 58%),
+        radial-gradient(circle at center, transparent 0, transparent 68%, #22c55e 69%, transparent 71%);
+      background-repeat: no-repeat;
+    }
+
+    .hero-card-glow {
+      position: absolute;
+      width: 180px;
+      height: 180px;
+      right: 10%;
+      top: 10%;
+      background: radial-gradient(circle, rgba(56, 189, 248, 0.48), transparent 60%);
+      opacity: 0.7;
+      filter: blur(2px);
+    }
+
+    /* --------------------
+       SECCIÓN CURSOS
+    --------------------- */
+    .section-header {
+      max-width: 680px;
+      margin: 0 auto 2.8rem;
+      text-align: center;
+    }
+
+    .section-title {
+      font-size: 1.6rem;
+      font-weight: 700;
+      margin-bottom: 0.4rem;
+      letter-spacing: -0.02em;
+    }
+
+    .section-subtitle {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+    }
+
+    .courses-grid {
+      display: grid;
+      gap: 1.6rem;
+    }
+
+    @media (min-width: 960px) {
+      .courses-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+
+    .course-card {
+      background: var(--card-bg);
+      border-radius: var(--radius-xl);
+      padding: 1.4rem;
+      border: 1px solid var(--border-soft);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.4);
+      display: flex;
+      flex-direction: column;
+      gap: 0.9rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .course-tag {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+    }
+
+    .course-title {
+      font-weight: 650;
+      font-size: 1rem;
+    }
+
+    .course-desc {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    .course-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .course-meta span {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      padding: 0.18rem 0.55rem;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.95);
+      border: 1px solid rgba(31, 41, 55, 0.9);
+    }
+
+    .course-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 0.5rem;
+      gap: 0.6rem;
+    }
+
+    .course-price {
+      display: flex;
+      flex-direction: column;
+      gap: 0.1rem;
+    }
+
+    .course-price-main {
+      font-weight: 700;
+      font-size: 1rem;
+    }
+
+    .course-price-note {
+      font-size: 0.72rem;
+      color: var(--text-muted);
+    }
+
+    .course-bg-accent {
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at top left, rgba(59, 130, 246, 0.4), transparent 55%);
+      opacity: 0.16;
+      pointer-events: none;
+    }
+
+    .course-card:nth-child(2) .course-bg-accent {
+      background: radial-gradient(circle at top right, rgba(249, 115, 22, 0.5), transparent 55%);
+    }
+
+    .course-card:nth-child(3) .course-bg-accent {
+      background: radial-gradient(circle at bottom, rgba(34, 197, 94, 0.5), transparent 55%);
+    }
+
+    /* --------------------
+       CÓMO FUNCIONA
+    --------------------- */
+    .steps-grid {
+      display: grid;
+      gap: 1.1rem;
+    }
+
+    @media (min-width: 900px) {
+      .steps-grid {
+        grid-template-columns: 1.2fr 1fr;
+        align-items: center;
+        gap: 2.5rem;
+      }
+    }
+
+    .steps-list {
+      display: grid;
+      gap: 0.8rem;
+    }
+
+    .step-item {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 0.7rem;
+      padding: 0.8rem 0.9rem;
+      border-radius: 16px;
+      background: rgba(15, 23, 42, 0.95);
+      border: 1px solid rgba(31, 41, 55, 0.9);
+    }
+
+    .step-number {
+      width: 22px;
+      height: 22px;
+      border-radius: 999px;
+      background: rgba(79, 70, 229, 0.15);
+      border: 1px solid rgba(129, 140, 248, 0.7);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.8rem;
+      color: var(--accent-strong);
+      font-weight: 600;
+    }
+
+    .step-title {
+      font-size: 0.9rem;
+      font-weight: 600;
+      margin-bottom: 0.15rem;
+    }
+
+    .step-desc {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .steps-highlight-card {
+      background: radial-gradient(circle at top, #111827, #020617);
+      border-radius: 18px;
+      border: 1px solid rgba(148, 163, 184, 0.35);
+      padding: 1.1rem 1.1rem 1.2rem;
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.5);
+      display: grid;
+      gap: 0.7rem;
+      font-size: 0.87rem;
+    }
+
+    .highlight-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.8rem;
+    }
+
+    .highlight-kpi {
+      display: flex;
+      flex-direction: column;
+      gap: 0.15rem;
+    }
+
+    .highlight-kpi-label {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    .highlight-kpi-value {
+      font-weight: 650;
+      font-size: 1.1rem;
+    }
+
+    .highlight-track {
+      position: relative;
+      height: 6px;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.9);
+      overflow: hidden;
+      margin-top: 0.25rem;
+    }
+
+    .highlight-fill {
+      position: absolute;
+      inset: 0;
+      width: 80%;
+      background: linear-gradient(to right, #22c55e, #eab308);
+    }
+
+    /* --------------------
+       TESTIMONIOS
+    --------------------- */
+    .testimonials {
+      border-top: 1px solid rgba(15, 23, 42, 0.9);
+      border-bottom: 1px solid rgba(15, 23, 42, 0.9);
+      background: linear-gradient(to bottom, rgba(15, 23, 42, 0.9), rgba(3, 7, 18, 0.9));
+    }
+
+    .testimonials-grid {
+      display: grid;
+      gap: 1.4rem;
+    }
+
+    @media (min-width: 900px) {
+      .testimonials-grid {
+        grid-template-columns: 1.2fr 1fr;
+        gap: 2.2rem;
+      }
+    }
+
+    .testimonial-card {
+      background: rgba(15, 23, 42, 0.9);
+      border-radius: var(--radius-xl);
+      border: 1px solid rgba(55, 65, 81, 0.9);
+      padding: 1.2rem 1.3rem;
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.55);
+      display: grid;
+      gap: 0.6rem;
+      font-size: 0.9rem;
+    }
+
+    .testimonial-quote {
+      font-style: italic;
+      color: var(--text-main);
+    }
+
+    .testimonial-author {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.7rem;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .avatar-circle {
+      width: 26px;
+      height: 26px;
+      border-radius: 999px;
+      background: radial-gradient(circle at top, #fbbf24, #fb7185, #6366f1);
+      display: inline-block;
+      margin-right: 0.45rem;
+    }
+
+    .stars {
+      font-size: 0.85rem;
+      color: #facc15;
+    }
+
+    .testimonial-small-grid {
+      display: grid;
+      gap: 0.9rem;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    /* --------------------
+       PRICING
+    --------------------- */
+    .pricing-grid {
+      display: grid;
+      gap: 1.4rem;
+    }
+
+    @media (min-width: 900px) {
+      .pricing-grid {
+        grid-template-columns: 1.1fr 1.2fr;
+        gap: 2.2rem;
+        align-items: center;
+      }
+    }
+
+    .pricing-card {
+      background: radial-gradient(circle at top, #1f2937, #020617);
+      border-radius: 22px;
+      border: 1px solid rgba(148, 163, 184, 0.4);
+      padding: 1.4rem 1.6rem;
+      box-shadow: 0 18px 44px rgba(0, 0, 0, 0.6);
+      display: grid;
+      gap: 0.9rem;
+    }
+
+    .pricing-title {
+      font-size: 1rem;
+      font-weight: 650;
+    }
+
+    .pricing-price {
+      font-size: 1.6rem;
+      font-weight: 750;
+    }
+
+    .pricing-price span {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      font-weight: 400;
+    }
+
+    .pricing-list {
+      margin-top: 0.5rem;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      display: grid;
+      gap: 0.45rem;
+    }
+
+    .pricing-list-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.45rem;
+    }
+
+    .check-circle {
+      width: 16px;
+      height: 16px;
+      border-radius: 999px;
+      background: rgba(34, 197, 94, 0.16);
+      border: 1px solid rgba(34, 197, 94, 0.7);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.7rem;
+      color: var(--success);
+      margin-top: 0.1rem;
+    }
+
+    .pricing-note {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .pricing-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      font-size: 0.75rem;
+    }
+
+    /* --------------------
+       FAQ
+    --------------------- */
+    .faq-grid {
+      display: grid;
+      gap: 1.6rem;
+    }
+
+    @media (min-width: 900px) {
+      .faq-grid {
+        grid-template-columns: 1.1fr 1.3fr;
+        gap: 2.4rem;
+      }
+    }
+
+    .faq-item {
+      border-radius: 16px;
+      border: 1px solid rgba(31, 41, 55, 0.9);
+      background: rgba(15, 23, 42, 0.9);
+      margin-bottom: 0.7rem;
+      overflow: hidden;
+    }
+
+    .faq-question {
+      padding: 0.8rem 0.9rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.6rem;
+      cursor: pointer;
+      font-size: 0.9rem;
+    }
+
+    .faq-question-text {
+      font-weight: 500;
+    }
+
+    .faq-toggle-icon {
+      width: 20px;
+      height: 20px;
+      border-radius: 999px;
+      border: 1px solid rgba(148, 163, 184, 0.7);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    .faq-answer {
+      padding: 0 0.9rem 0.8rem;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      display: none;
+    }
+
+    .faq-item.open .faq-answer {
+      display: block;
+    }
+
+    .faq-item.open .faq-toggle-icon {
+      background: rgba(148, 163, 184, 0.2);
+    }
+
+    /* --------------------
+       CONTACTO
+    --------------------- */
+    .contact-grid {
+      display: grid;
+      gap: 1.6rem;
+    }
+
+    @media (min-width: 900px) {
+      .contact-grid {
+        grid-template-columns: 1.1fr 1.1fr;
+        gap: 2.4rem;
+      }
+    }
+
+    form {
+      display: grid;
+      gap: 0.9rem;
+    }
+
+    label {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    input,
+    textarea,
+    select {
+      width: 100%;
+      padding: 0.65rem 0.8rem;
+      border-radius: 10px;
+      border: 1px solid rgba(31, 41, 55, 0.9);
+      background: rgba(15, 23, 42, 0.95);
+      color: var(--text-main);
+      font-size: 0.9rem;
+      outline: none;
+      transition: border-color 0.12s ease, box-shadow 0.12s ease, background 0.12s ease;
+    }
+
+    input:focus,
+    textarea:focus,
+    select:focus {
+      border-color: rgba(129, 140, 248, 0.8);
+      box-shadow: 0 0 0 1px rgba(129, 140, 248, 0.5);
+      background: rgba(15, 23, 42, 1);
+    }
+
+    textarea {
+      min-height: 100px;
+      resize: vertical;
+    }
+
+    .form-row {
+      display: grid;
+      gap: 0.8rem;
+    }
+
+    @media (min-width: 640px) {
+      .form-row {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    .form-help {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    /* --------------------
+       FOOTER
+    --------------------- */
+    footer {
+      border-top: 1px solid rgba(15, 23, 42, 0.9);
+      padding: 1.5rem 0 2rem;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .footer-row {
+      display: flex;
+      flex-direction: column;
+      gap: 0.8rem;
+    }
+
+    @media (min-width: 768px) {
+      .footer-row {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+      }
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.9rem;
+    }
+
+    .footer-links a {
+      opacity: 0.85;
+    }
+
+    .footer-links a:hover {
+      opacity: 1;
+    }
+  </style>
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header>
+    <nav class="nav">
+      <div class="nav-left">
+        <div class="logo-mark">AA</div>
+        <div class="logo-text">
+          <span class="logo-title">Academia Automatizaciones</span>
+          <span class="logo-subtitle">YouTube · Dropshipping · IA</span>
+        </div>
+      </div>
+
+      <div class="nav-links">
+        <a href="#cursos">Cursos</a>
+        <a href="#metodo">Método</a>
+        <a href="#testimonios">Resultados</a>
+        <a href="#faq">Preguntas</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+
+      <div class="nav-cta">
+        <span class="pill">
+          <span class="badge-green">Nuevo</span> Acceso vitalicio
+        </span>
+        <button class="btn btn-primary" onclick="scrollToSection('cursos')">
+          Ver programas
+        </button>
+      </div>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú">
+        <span></span>
+        <span style="font-size: 0.7rem;">Menú</span>
+      </button>
+    </nav>
+
+    <div class="nav-mobile" id="navMobile">
+      <div class="nav-mobile-links">
+        <a href="#cursos" onclick="closeMobile()">Cursos</a>
+        <a href="#metodo" onclick="closeMobile()">Método</a>
+        <a href="#testimonios" onclick="closeMobile()">Resultados</a>
+        <a href="#faq" onclick="closeMobile()">Preguntas</a>
+        <a href="#contacto" onclick="closeMobile()">Contacto</a>
+      </div>
+      <div class="nav-mobile-cta">
+        <button class="btn btn-primary" style="flex: 1;" onclick="scrollToSection('cursos')">
+          Ver programas
+        </button>
+        <button class="btn btn-outline" style="flex: 1;" onclick="scrollToSection('contacto')">
+          Hablar con nosotros
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main>
+    <section class="hero" id="inicio">
+      <div class="container hero-grid">
+        <div>
+          <div class="tag">
+            <span class="tag-dot"></span>
+            <span>De 0 a tus primeros ingresos online</span>
+          </div>
+
+          <h1 class="hero-title">
+            Construye sistemas que trabajen por ti con
+            <span>YouTube, Dropshipping e IA</span>.
+          </h1>
+
+          <p class="hero-subtitle">
+            Aprende a automatizar canales de YouTube, lanzar tiendas de
+            dropshipping rentables y utilizar la Inteligencia Artificial
+            para multiplicar tu tiempo y tus resultados.
+          </p>
+
+          <div class="hero-bullets">
+            <div class="hero-bullets-item">
+              <div class="hero-bullets-item-icon">✓</div>
+              <div>Sin necesidad de mostrar tu cara ni tener experiencia previa.</div>
+            </div>
+            <div class="hero-bullets-item">
+              <div class="hero-bullets-item-icon">✓</div>
+              <div>Plantillas, guiones, prompts y sistemas listos para usar.</div>
+            </div>
+            <div class="hero-bullets-item">
+              <div class="hero-bullets-item-icon">✓</div>
+              <div>Acceso vitalicio a las clases y futuras actualizaciones.</div>
+            </div>
+          </div>
+
+          <div class="hero-cta-row">
+            <button class="btn btn-primary" onclick="scrollToSection('cursos')">
+              Ver los 3 cursos
+            </button>
+            <button class="btn btn-outline" onclick="scrollToSection('metodo')">
+              Ver cómo funciona
+            </button>
+          </div>
+
+          <div class="hero-meta">
+            <div class="hero-meta-block">
+              <span class="badge-green">+150</span>
+              <span>alumnos formándose ahora mismo</span>
+            </div>
+            <span class="divider-dot"></span>
+            <div class="hero-meta-block">
+              <span>★ 4,9 / 5</span>
+              <span>valoración media</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <div class="hero-card">
+            <div class="hero-card-orbit"></div>
+            <div class="hero-card-glow"></div>
+
+            <div class="hero-card-header">
+              <div>
+                <div class="hero-card-title">Panel de resultados</div>
+                <div style="font-size: 0.75rem; color: var(--text-muted);">
+                  Ejemplo de lo que aprenderás a construir
+                </div>
+              </div>
+              <div class="hero-card-chip">Sistema automatizado</div>
+            </div>
+
+            <div class="hero-card-main">
+              <div class="hero-card-grid">
+                <div class="hero-mini-card">
+                  <div class="hero-mini-label">Canales de YouTube</div>
+                  <div class="hero-mini-value">3 activos</div>
+                  <div class="hero-mini-pill">
+                    <span>⬆</span> escalan 24/7
+                  </div>
+                </div>
+                <div class="hero-mini-card">
+                  <div class="hero-mini-label">Tiendas</div>
+                  <div class="hero-mini-value">2 en marcha</div>
+                  <div class="hero-mini-pill">
+                    <span>⚡</span> ads + IA
+                  </div>
+                </div>
+                <div class="hero-mini-card">
+                  <div class="hero-mini-label">Ingresos online</div>
+                  <div class="hero-mini-value">1.250€/mes</div>
+                  <div class="hero-mini-pill">
+                    <span>🎯</span> objetivo alumno
+                  </div>
+                </div>
+              </div>
+
+              <div class="hero-timeline">
+                <div class="hero-timeline-item">
+                  <span>Semana 1</span>
+                  <span>Fundamentos y mentalidad correcta</span>
+                </div>
+                <div class="hero-timeline-item">
+                  <span>Semana 2-3</span>
+                  <span>Montaje de sistemas y automatizaciones</span>
+                </div>
+                <div class="hero-timeline-item">
+                  <span>Semana 4+</span>
+                  <span>Optimización, escalado y métricas</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="hero-card-footer">
+              <div class="hero-badge-live">
+                <span class="hero-badge-dot"></span>
+                <span>Actualizamos con nuevas estrategias</span>
+              </div>
+              <span>Acceso inmediato tras el pago</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CURSOS -->
+    <section id="cursos">
+      <div class="container">
+        <div class="section-header">
+          <div class="tag">
+            <span class="tag-dot"></span>
+            <span>Programas incluidos</span>
+          </div>
+          <h2 class="section-title">Tres caminos para crear ingresos online</h2>
+          <p class="section-subtitle">
+            Puedes hacer solo uno o combinarlos. Todos los cursos están pensados
+            para que puedas empezar desde cero y montar tu primer sistema
+            en pocas semanas.
+          </p>
+        </div>
+
+        <div class="courses-grid">
+          <!-- Curso 1 -->
+          <article class="course-card">
+            <div class="course-bg-accent"></div>
+            <div style="position: relative; z-index: 1;">
+              <div class="course-tag">Curso 1 · YouTube Automatizado</div>
+              <h3 class="course-title">
+                Automatiza canales de YouTube sin salir en cámara
+              </h3>
+              <p class="course-desc">
+                Aprende a encontrar nichos rentables, generar guiones con IA,
+                producir vídeos automatizados y delegar la edición para
+                construir canales que publican contenido mientras tú haces otra cosa.
+              </p>
+
+              <div class="course-meta">
+                <span>+60 lecciones</span>
+                <span>Plantillas de guiones</span>
+                <span>Checklist de publicación</span>
+              </div>
+
+              <div class="course-footer">
+                <div class="course-price">
+                  <span class="course-price-main">129€</span>
+                  <span class="course-price-note">Pago único · Acceso vitalicio</span>
+                </div>
+                <button class="btn btn-outline">
+                  Ver temario
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Curso 2 -->
+          <article class="course-card">
+            <div class="course-bg-accent"></div>
+            <div style="position: relative; z-index: 1;">
+              <div class="course-tag">Curso 2 · Dropshipping realista</div>
+              <h3 class="course-title">
+                Dropshipping paso a paso sin humo ni promesas vacías
+              </h3>
+              <p class="course-desc">
+                Desde elegir producto hasta configurar tu tienda, conectar
+                proveedores, lanzar anuncios y entender números para no perder
+                dinero en pruebas eternas.
+              </p>
+
+              <div class="course-meta">
+                <span>+45 lecciones</span>
+                <span>Modelos de anuncios</span>
+                <span>Plantilla de métricas</span>
+              </div>
+
+              <div class="course-footer">
+                <div class="course-price">
+                  <span class="course-price-main">149€</span>
+                  <span class="course-price-note">Incluye actualizaciones de mercado</span>
+                </div>
+                <button class="btn btn-outline">
+                  Ver temario
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Curso 3 -->
+          <article class="course-card">
+            <div class="course-bg-accent"></div>
+            <div style="position: relative; z-index: 1;">
+              <div class="course-tag">Curso 3 · IA aplicada al dinero</div>
+              <h3 class="course-title">
+                IA en tu día a día para ganar tiempo y dinero
+              </h3>
+              <p class="course-desc">
+                Domina los prompts, automatiza tareas repetitivas, crea sistemas
+                que trabajen para tus proyectos y aprende a usar IA como un
+                asistente que entiende tu negocio.
+              </p>
+
+              <div class="course-meta">
+                <span>+50 lecciones</span>
+                <span>Prompts listos para usar</span>
+                <span>Zaps y automatizaciones</span>
+              </div>
+
+              <div class="course-footer">
+                <div class="course-price">
+                  <span class="course-price-main">119€</span>
+                  <span class="course-price-note">Ideal para combinar con los otros</span>
+                </div>
+                <button class="btn btn-outline">
+                  Ver temario
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CÓMO FUNCIONA -->
+    <section id="metodo">
+      <div class="container">
+        <div class="section-header" style="margin-bottom: 2.2rem;">
+          <div class="tag">
+            <span class="tag-dot"></span>
+            <span>Método</span>
+          </div>
+          <h2 class="section-title">No son solo vídeos, es un sistema completo</h2>
+          <p class="section-subtitle">
+            Cada curso está pensado para llevarte de la teoría a la acción con
+            hojas de cálculo, plantillas, guiones, prompts, checklists y ejemplos reales.
+          </p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="steps-list">
+            <div class="step-item">
+              <div class="step-number">1</div>
+              <div>
+                <div class="step-title">Acceso inmediato a la plataforma</div>
+                <div class="step-desc">
+                  Tras completar el pago recibirás tu acceso al área de alumnos
+                  con todos los cursos disponibles desde el primer minuto.
+                </div>
+              </div>
+            </div>
+
+            <div class="step-item">
+              <div class="step-number">2</div>
+              <div>
+                <div class="step-title">Ruta guiada según tu situación</div>
+                <div class="step-desc">
+                  Tanto si partes de cero como si ya tienes experiencia, te
+                  indicamos por qué lecciones empezar para no perder tiempo.
+                </div>
+              </div>
+            </div>
+
+            <div class="step-item">
+              <div class="step-number">3</div>
+              <div>
+                <div class="step-title">Implementación paso a paso</div>
+                <div class="step-desc">
+                  Ve aplicando lo que aprendes en tu canal, tienda o sistema
+                  de IA a la vez que avanzas en el contenido.
+                </div>
+              </div>
+            </div>
+
+            <div class="step-item">
+              <div class="step-number">4</div>
+              <div>
+                <div class="step-title">Optimización y escalado</div>
+                <div class="step-desc">
+                  Analiza métricas, corrige errores y escala lo que funciona
+                  sin complicar tu vida ni vivir pegado al ordenador.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <aside class="steps-highlight-card">
+            <div class="highlight-row">
+              <div class="highlight-kpi">
+                <span class="highlight-kpi-label">Tiempo medio para lanzar tu primer sistema</span>
+                <span class="highlight-kpi-value">4 semanas</span>
+                <div class="highlight-track">
+                  <div class="highlight-fill"></div>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <p>
+                No prometemos hacerte rico de la noche a la mañana. Te damos
+                herramientas reales para montar sistemas sólidos y que entiendas
+                lo que estás haciendo.
+              </p>
+            </div>
+
+            <div class="pricing-badges">
+              <span class="pill">Actualizaciones incluidas</span>
+              <span class="pill">Sin cuotas mensuales ocultas</span>
+              <span class="pill">Acceso desde móvil y ordenador</span>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIOS -->
+    <section class="testimonials" id="testimonios">
+      <div class="container">
+        <div class="section-header" style="margin-bottom: 2.2rem;">
+          <div class="tag">
+            <span class="tag-dot"></span>
+            <span>Resultados reales</span>
+          </div>
+          <h2 class="section-title">Lo que dicen los alumnos</h2>
+          <p class="section-subtitle">
+            Personas normales que han empezado desde cero y han montado sus
+            primeras fuentes de ingresos online siguiendo los pasos del programa.
+          </p>
+        </div>
+
+        <div class="testimonials-grid">
+          <div class="testimonial-card">
+            <p class="testimonial-quote">
+              “Llevaba años queriendo montar algo online y siempre me liaba con
+              mil vídeos de YouTube. Aquí por fin he seguido un sistema claro.
+              Mi canal automatizado ya genera ingresos constantes y estoy
+              montando mi primera tienda.”
+            </p>
+            <div class="testimonial-author">
+              <div>
+                <span class="avatar-circle"></span>
+                <span>Alex M. · 23 años</span>
+              </div>
+              <div class="stars">★★★★★</div>
+            </div>
+          </div>
+
+          <div class="testimonial-small-grid">
+            <div>
+              <strong>Resultados orientativos</strong>
+              <p>
+                Cada caso es distinto y depende de tu dedicación, pero la mayoría
+                de alumnos que aplican el contenido empiezan a ver resultados
+                entre las 4 y 12 semanas.
+              </p>
+            </div>
+            <div>
+              <strong>Sin postureo</strong>
+              <p>
+                No enseñamos capturas falsas ni Lambo en la miniatura. Te
+                mostramos números reales y también los fallos, para que no los repitas.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section id="pricing">
+      <div class="container">
+        <div class="section-header" style="margin-bottom: 2.2rem;">
+          <div class="tag">
+            <span class="tag-dot"></span>
+            <span>Inversión</span>
+          </div>
+          <h2 class="section-title">Accede a los 3 cursos con una sola compra</h2>
+          <p class="section-subtitle">
+            Pago único, acceso inmediato y todas las futuras actualizaciones
+            incluidas. Sin suscripciones raras ni cargos sorpresa.
+          </p>
+        </div>
+
+        <div class="pricing-grid">
+          <div>
+            <h3 class="pricing-title">Pack completo: YouTube + Dropshipping + IA</h3>
+            <p class="section-subtitle" style="margin-top: 0.4rem;">
+              Recomendado si quieres construir un ecosistema completo de ingresos
+              combinando contenido, e-commerce y automatización con IA.
+            </p>
+            <div style="margin-top: 1.2rem;">
+              <span class="pill">
+                <span class="badge-green">Ahorra</span> más de 100€ frente a comprarlos por separado
+              </span>
+            </div>
+          </div>
+
+          <div class="pricing-card">
+            <div class="pricing-price">
+              <span class="pricing-price">297€ <span>pago único</span></span>
+            </div>
+            <div class="pricing-list">
+              <div class="pricing-list-item">
+                <div class="check-circle">✓</div>
+                <div>Acceso completo a los 3 cursos con todas sus lecciones.</div>
+              </div>
+              <div class="pricing-list-item">
+                <div class="check-circle">✓</div>
+                <div>Plantillas de guiones, prompts, hojas de cálculo y checklists.</div>
+              </div>
+              <div class="pricing-list-item">
+                <div class="check-circle">✓</div>
+                <div>Actualizaciones periódicas sin coste extra.</div>
+              </div>
+              <div class="pricing-list-item">
+                <div class="check-circle">✓</div>
+                <div>Acceso desde cualquier dispositivo, cuando quieras.</div>
+              </div>
+            </div>
+
+            <button class="btn btn-primary" style="margin-top: 0.9rem; width: 100%;">
+              Quiero unirme ahora
+            </button>
+
+            <p class="pricing-note">
+              *Esta página es solo un ejemplo de diseño. Aquí enlazarías con tu pasarela
+              de pago (Stripe, PayPal, etc.).
+            </p>
+
+            <div class="pricing-badges">
+              <span class="pill">Pago seguro</span>
+              <span class="pill">Factura disponible</span>
+              <span class="pill">Soporte para dudas técnicas</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+      <div class="container">
+        <div class="faq-grid">
+          <div>
+            <div class="tag">
+              <span class="tag-dot"></span>
+              <span>Preguntas frecuentes</span>
+            </div>
+            <h2 class="section-title" style="text-align: left; margin-top: 0.6rem;">
+              Lo que todo el mundo pregunta antes de entrar
+            </h2>
+            <p class="section-subtitle" style="text-align: left;">
+              Si te queda alguna duda después de leer esto, puedes escribirnos
+              desde el formulario de contacto y te responderemos cuanto antes.
+            </p>
+          </div>
+
+          <div>
+            <div class="faq-item">
+              <div class="faq-question">
+                <span class="faq-question-text">¿Necesito experiencia previa?</span>
+                <div class="faq-toggle-icon">+</div>
+              </div>
+              <div class="faq-answer">
+                No. Los cursos están pensados para partir desde cero. Si ya tienes
+                un canal, tienda o experiencia con IA, podrás ir directo a las
+                lecciones avanzadas para optimizar lo que ya tienes.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <div class="faq-question">
+                <span class="faq-question-text">¿Cuánto tiempo tendré acceso?</span>
+                <div class="faq-toggle-icon">+</div>
+              </div>
+              <div class="faq-answer">
+                Acceso vitalicio. Pagas una sola vez y podrás entrar siempre,
+                incluyendo nuevas lecciones y actualizaciones que vayamos
+                añadiendo en el futuro.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <div class="faq-question">
+                <span class="faq-question-text">¿Garantizáis que voy a ganar X dinero?</span>
+                <div class="faq-toggle-icon">+</div>
+              </div>
+              <div class="faq-answer">
+                No. Nadie honesto puede prometerte resultados específicos.
+                Te damos herramientas, sistemas y ejemplos probados; tus resultados
+                dependen de tu situación y de cuánto apliques el contenido.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <div class="faq-question">
+                <span class="faq-question-text">¿Qué pasa si tengo dudas técnicas?</span>
+                <div class="faq-toggle-icon">+</div>
+              </div>
+              <div class="faq-answer">
+                Dentro de la plataforma podrás contactar con soporte para dudas
+                técnicas sobre el contenido, accesos o actualizaciones.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto">
+      <div class="container">
+        <div class="section-header" style="margin-bottom: 2.2rem;">
+          <div class="tag">
+            <span class="tag-dot"></span>
+            <span>Contacto</span>
+          </div>
+          <h2 class="section-title">¿Hablamos de tu caso concreto?</h2>
+          <p class="section-subtitle">
+            Si no sabes por dónde empezar, cuéntanos un poco sobre tu situación
+            y te diremos cuál es el mejor camino para ti.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <form>
+            <div class="form-row">
+              <div>
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" />
+              </div>
+              <div>
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="tuemail@ejemplo.com" />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div>
+                <label for="interes">¿Qué te interesa más?</label>
+                <select id="interes" name="interes">
+                  <option value="">Selecciona una opción</option>
+                  <option value="youtube">Automatizar YouTube</option>
+                  <option value="dropshipping">Empezar en dropshipping</option>
+                  <option value="ia">Usar IA para ganar dinero</option>
+                  <option value="todo">Un poco de todo</option>
+                </select>
+              </div>
+              <div>
+                <label for="experiencia">Nivel actual</label>
+                <select id="experiencia" name="experiencia">
+                  <option value="">Selecciona tu nivel</option>
+                  <option value="0">Completamente principiante</option>
+                  <option value="1-2">He probado alguna cosa</option>
+                  <option value="avanzado">Ya tengo algo montado</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label for="mensaje">Cuéntanos tu situación</label>
+              <textarea id="mensaje" name="mensaje" placeholder="Ejemplo: tengo un trabajo a tiempo completo, quiero montar algo aparte, dispongo de X horas a la semana..."></textarea>
+            </div>
+
+            <p class="form-help">
+              *Aquí conectarías este formulario con tu backend, tu email o tu
+              herramienta de email marketing para recibir los mensajes.
+            </p>
+
+            <button type="submit" class="btn btn-primary">
+              Enviar mensaje
+            </button>
+          </form>
+
+          <div>
+            <h3 class="pricing-title">¿Cómo usamos la IA dentro de los cursos?</h3>
+            <p class="section-subtitle" style="margin-top: 0.6rem;">
+              No se trata de “preguntar cualquier cosa al chat” y ya. Te damos
+              prompts probados, estructuras y flujos para que la IA te ayude de
+              verdad a crear, analizar y automatizar.
+            </p>
+
+            <ul class="pricing-list" style="margin-top: 1rem;">
+              <li class="pricing-list-item">
+                <div class="check-circle">✓</div>
+                <div>Generación de ideas y guiones para YouTube sin bloquearte.</div>
+              </li>
+              <li class="pricing-list-item">
+                <div class="check-circle">✓</div>
+                <div>Validación rápida de productos y descripciones para tu tienda.</div>
+              </li>
+              <li class="pricing-list-item">
+                <div class="check-circle">✓</div>
+                <div>Automatización de tareas repetitivas con herramientas externas.</div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container footer-row">
+      <span>© 2025 Academia Automatizaciones. Todos los derechos reservados.</span>
+      <div class="footer-links">
+        <a href="#inicio">Volver arriba</a>
+        <a href="#">Aviso legal</a>
+        <a href="#">Política de privacidad</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Scroll suave
+    function scrollToSection(id) {
+      const section = document.getElementById(id);
+      if (section) {
+        section.scrollIntoView({ behavior: "smooth" });
+      }
+    }
+
+    // Navegación móvil
+    const navToggle = document.getElementById("navToggle");
+    const navMobile = document.getElementById("navMobile");
+
+    if (navToggle) {
+      navToggle.addEventListener("click", () => {
+        navToggle.classList.toggle("active");
+        navMobile.classList.toggle("open");
+      });
+    }
+
+    function closeMobile() {
+      navToggle.classList.remove("active");
+      navMobile.classList.remove("open");
+    }
+
+    // FAQ acordeón
+    const faqItems = document.querySelectorAll(".faq-item");
+    faqItems.forEach((item) => {
+      const question = item.querySelector(".faq-question");
+      question.addEventListener("click", () => {
+        item.classList.toggle("open");
+      });
+    });
+  </script>
+</body>
+</html>
